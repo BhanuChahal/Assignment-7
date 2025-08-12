@@ -1,0 +1,1 @@
+package com.chefswar.domain.enums; public enum OrderStatus { CREATED, PAID, CANCELLED, FULFILLED }

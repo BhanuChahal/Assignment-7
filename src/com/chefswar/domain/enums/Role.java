@@ -1,0 +1,1 @@
+package com.chefswar.domain.enums; public enum Role { CUSTOMER, RESTAURANT_OWNER, SYSTEM_ADMIN }
